@@ -26,7 +26,10 @@
 				"ms-toolsai.jupyter"
 			]
 		}
-	}
+	},
+	// Run setup after the container is created: update azd and install the
+	// Azure AI Agents azd extension.
+	"postCreateCommand": "bash .devcontainer/post-create.sh"
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	// "features": {},
