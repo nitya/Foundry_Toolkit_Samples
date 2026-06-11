@@ -1,0 +1,68 @@
+[
+  {
+    "car_id": "TKO-CAR-1",
+    "city": "Tokyo",
+    "vendor": "DriveJP",
+    "category": "compact",
+    "model": "Toyota Yaris",
+    "transmission": "automatic",
+    "daily_usd": 48,
+    "seats": 5,
+    "unlimited_mileage": true
+  },
+  {
+    "car_id": "TKO-CAR-2",
+    "city": "Tokyo",
+    "vendor": "DriveJP",
+    "category": "suv",
+    "model": "Honda CR-V",
+    "transmission": "automatic",
+    "daily_usd": 86,
+    "seats": 5,
+    "unlimited_mileage": true
+  },
+  {
+    "car_id": "PAR-CAR-1",
+    "city": "Paris",
+    "vendor": "EuroWheels",
+    "category": "economy",
+    "model": "Renault Clio",
+    "transmission": "manual",
+    "daily_usd": 39,
+    "seats": 5,
+    "unlimited_mileage": false
+  },
+  {
+    "car_id": "PAR-CAR-2",
+    "city": "Paris",
+    "vendor": "EuroWheels",
+    "category": "luxury",
+    "model": "Mercedes C-Class",
+    "transmission": "automatic",
+    "daily_usd": 145,
+    "seats": 5,
+    "unlimited_mileage": true
+  },
+  {
+    "car_id": "LON-CAR-1",
+    "city": "London",
+    "vendor": "BritDrive",
+    "category": "compact",
+    "model": "Vauxhall Corsa",
+    "transmission": "manual",
+    "daily_usd": 44,
+    "seats": 5,
+    "unlimited_mileage": true
+  },
+  {
+    "car_id": "LON-CAR-2",
+    "city": "London",
+    "vendor": "BritDrive",
+    "category": "suv",
+    "model": "Land Rover Discovery",
+    "transmission": "automatic",
+    "daily_usd": 120,
+    "seats": 7,
+    "unlimited_mileage": true
+  }
+]

@@ -1,0 +1,32 @@
+# agent.yaml — Foundry hosted agent manifest
+# ==============================================================================
+# Declares the agent's metadata, the protocol it serves, and the runtime
+# environment variables it needs. The Foundry deploy workflow reads this file.
+#
+# Agent name rules: start/end alphanumeric, hyphens allowed in the middle,
+# max 63 chars. (e.g. "travel-concierge" is valid; "travel_concierge" is NOT.)
+#
+# NOTE: Do NOT list reserved variables here (anything starting with FOUNDRY_ or
+# AGENT_, plus PORT / OTEL_EXPORTER_OTLP_ENDPOINT /
+# APPLICATIONINSIGHTS_CONNECTION_STRING). Foundry injects those automatically.
+# ==============================================================================
+name: travel-concierge
+description: >-
+  A multi-agent travel concierge built with Microsoft Agent Framework. A
+  coordinator agent delegates to flight, hotel, and car-rental specialists to
+  assemble complete trip plans. Powered by Cohere command-a.
+
+template:
+  kind: hosted
+  protocols:
+    - type: responses
+      version: "2025-01-01"
+  environment_variables:
+    - name: MODEL_ENDPOINT
+      description: OpenAI-compatible endpoint for the Cohere command-a deployment.
+    - name: MODEL_API_KEY
+      description: >-
+        Deployment key. Leave unset to use the agent's managed identity
+        (keyless Microsoft Entra ID auth) in production.
+    - name: MODEL_DEPLOYMENT_NAME
+      description: The model deployment name (e.g. command-a).

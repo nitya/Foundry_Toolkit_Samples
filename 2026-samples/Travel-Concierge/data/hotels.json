@@ -1,0 +1,72 @@
+[
+  {
+    "hotel_id": "TKO-001",
+    "name": "Shinjuku Garden Hotel",
+    "city": "Tokyo",
+    "stars": 4,
+    "nightly_usd": 185,
+    "neighborhood": "Shinjuku",
+    "amenities": ["wifi", "breakfast", "gym", "near_station"],
+    "rating": 4.5
+  },
+  {
+    "hotel_id": "TKO-002",
+    "name": "Asakusa Riverside Ryokan",
+    "city": "Tokyo",
+    "stars": 3,
+    "nightly_usd": 110,
+    "neighborhood": "Asakusa",
+    "amenities": ["wifi", "onsen", "breakfast"],
+    "rating": 4.7
+  },
+  {
+    "hotel_id": "TKO-003",
+    "name": "Ginza Skyline Suites",
+    "city": "Tokyo",
+    "stars": 5,
+    "nightly_usd": 420,
+    "neighborhood": "Ginza",
+    "amenities": ["wifi", "spa", "pool", "concierge", "near_station"],
+    "rating": 4.8
+  },
+  {
+    "hotel_id": "PAR-001",
+    "name": "Le Marais Boutique",
+    "city": "Paris",
+    "stars": 4,
+    "nightly_usd": 240,
+    "neighborhood": "Le Marais",
+    "amenities": ["wifi", "breakfast", "bar"],
+    "rating": 4.6
+  },
+  {
+    "hotel_id": "PAR-002",
+    "name": "Montmartre Budget Inn",
+    "city": "Paris",
+    "stars": 2,
+    "nightly_usd": 95,
+    "neighborhood": "Montmartre",
+    "amenities": ["wifi"],
+    "rating": 4.1
+  },
+  {
+    "hotel_id": "LON-001",
+    "name": "Westminster Grand",
+    "city": "London",
+    "stars": 5,
+    "nightly_usd": 390,
+    "neighborhood": "Westminster",
+    "amenities": ["wifi", "spa", "gym", "concierge", "breakfast"],
+    "rating": 4.7
+  },
+  {
+    "hotel_id": "LON-002",
+    "name": "Shoreditch Loft Hotel",
+    "city": "London",
+    "stars": 3,
+    "nightly_usd": 160,
+    "neighborhood": "Shoreditch",
+    "amenities": ["wifi", "bar", "near_station"],
+    "rating": 4.4
+  }
+]

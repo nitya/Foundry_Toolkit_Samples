@@ -1,0 +1,22 @@
+# ── Microsoft Agent Framework (core SDK) ─────────────────────────
+agent-framework
+
+# ── Foundry hosting adapter (HTTP server for local + deployed agent)
+agent-framework-foundry-hosting
+
+# ── Azure auth (keyless / Entra ID model access) ─────────────────
+azure-identity
+
+# ── Local evaluation (Azure AI Evaluation SDK) ───────────────────
+azure-ai-evaluation
+
+# ── Tracing exporter (OTLP gRPC → Foundry Toolkit trace viewer) ──
+opentelemetry-exporter-otlp-proto-grpc
+
+# ── Local debugging with the Foundry Toolkit Agent Inspector ─────
+debugpy
+agent-dev-cli>=0.0.1b260427
+
+# ── Utilities ────────────────────────────────────────────────────
+python-dotenv
+pydantic>=2.0.0

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Evaluation outputs
+eval/responses.jsonl
+eval/results.json
+eval/results.baseline.json
+
+# OS / editor
+.DS_Store

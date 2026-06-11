@@ -1,0 +1,8 @@
+{"query": "Plan a 5-night Tokyo trip from Seattle (SEA to NRT) departing 2026-07-12. I want a non-stop flight, a 4-star hotel under $250/night, and a compact automatic rental car.", "expected_topics": ["flight", "hotel", "car"]}
+{"query": "I need a non-stop flight from SEA to NRT on 2026-07-12 for under $900. What do you recommend?", "expected_topics": ["flight"]}
+{"query": "Find me a highly rated 4-star or better hotel in Tokyo under $250 a night.", "expected_topics": ["hotel"]}
+{"query": "I'm visiting Paris and want a luxury rental car with automatic transmission. What's available?", "expected_topics": ["car"]}
+{"query": "Plan a long weekend in Paris flying from San Francisco (SFO to CDG) on 2026-09-03. I'd like a boutique hotel in Le Marais and an economy car.", "expected_topics": ["flight", "hotel", "car"]}
+{"query": "Business trip: JFK to LHR on 2026-08-18, business class flight, a 5-star hotel in Westminster, and a 7-seat SUV.", "expected_topics": ["flight", "hotel", "car"]}
+{"query": "What's the cheapest flight from SEA to NRT around July 12, 2026, even with a stop?", "expected_topics": ["flight"]}
+{"query": "I want an affordable hotel in London near a station, around $160 a night.", "expected_topics": ["hotel"]}

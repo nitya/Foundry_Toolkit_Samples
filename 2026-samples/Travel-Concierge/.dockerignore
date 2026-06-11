@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+eval/responses.jsonl
+eval/results.json
+.git/
+.vscode/
+docs/
+*.md

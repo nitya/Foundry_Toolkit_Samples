@@ -1,0 +1,86 @@
+[
+  {
+    "flight_id": "AC101",
+    "airline": "AtlasAir",
+    "from": "SEA",
+    "to": "NRT",
+    "depart": "2026-07-12T09:30",
+    "arrive": "2026-07-13T13:05",
+    "duration_hours": 10.5,
+    "stops": 0,
+    "cabin": "economy",
+    "price_usd": 845
+  },
+  {
+    "flight_id": "AC102",
+    "airline": "AtlasAir",
+    "from": "SEA",
+    "to": "NRT",
+    "depart": "2026-07-12T22:10",
+    "arrive": "2026-07-14T05:40",
+    "duration_hours": 13.5,
+    "stops": 1,
+    "cabin": "economy",
+    "price_usd": 612
+  },
+  {
+    "flight_id": "PB220",
+    "airline": "PacBlue",
+    "from": "SEA",
+    "to": "NRT",
+    "depart": "2026-07-12T11:00",
+    "arrive": "2026-07-13T15:20",
+    "duration_hours": 10.3,
+    "stops": 0,
+    "cabin": "premium_economy",
+    "price_usd": 1320
+  },
+  {
+    "flight_id": "SK540",
+    "airline": "SkyKite",
+    "from": "SFO",
+    "to": "CDG",
+    "depart": "2026-09-03T16:45",
+    "arrive": "2026-09-04T12:10",
+    "duration_hours": 11.4,
+    "stops": 0,
+    "cabin": "economy",
+    "price_usd": 980
+  },
+  {
+    "flight_id": "SK541",
+    "airline": "SkyKite",
+    "from": "SFO",
+    "to": "CDG",
+    "depart": "2026-09-03T07:20",
+    "arrive": "2026-09-04T08:55",
+    "duration_hours": 14.6,
+    "stops": 1,
+    "cabin": "economy",
+    "price_usd": 720
+  },
+  {
+    "flight_id": "AC305",
+    "airline": "AtlasAir",
+    "from": "JFK",
+    "to": "LHR",
+    "depart": "2026-08-18T20:00",
+    "arrive": "2026-08-19T08:15",
+    "duration_hours": 7.2,
+    "stops": 0,
+    "cabin": "business",
+    "price_usd": 2640
+  },
+  {
+    "flight_id": "PB410",
+    "airline": "PacBlue",
+    "from": "JFK",
+    "to": "LHR",
+    "depart": "2026-08-18T18:30",
+    "arrive": "2026-08-19T06:50",
+    "duration_hours": 7.3,
+    "stops": 0,
+    "cabin": "economy",
+    "price_usd": 690
+  }
+]

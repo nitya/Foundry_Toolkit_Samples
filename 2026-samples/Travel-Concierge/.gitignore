@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment & secrets
+.env
+
+# Evaluation artifacts
+eval/responses.jsonl
+eval/results.json
+
+# OS / editor
+.DS_Store
